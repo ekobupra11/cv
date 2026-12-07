@@ -43,12 +43,8 @@
   <meta name="theme-color" content="#F8F7F4" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0B1120" media="(prefers-color-scheme: dark)" />
 
-  <!-- Inline Architectural Monogram Favicon -->
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1120'/%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='none' stroke='%23D4AF6A' stroke-width='2' stroke-opacity='0.65'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F1F5F9' font-family='sans-serif' font-size='22' font-weight='700' letter-spacing='1'%3EEBP%3C/text%3E%3C/svg%3E"
-  />
+  <!-- Profile Photo Favicon -->
+  <link rel="icon" type="image/jpeg" href="./assets/images/avatar-eko.jpg" />
 
   <!-- Anti-FOUC Theme Initialization -->
   <script>
@@ -132,10 +128,14 @@
        ======================================================================= -->
   <header id="site-header" class="site-header sticky top-0 z-40 border-b border-transparent">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-      <!-- Brand / Initials -->
+      <!-- Brand / Face Avatar -->
       <a href="#tentang" class="group inline-flex items-center gap-3 focus:outline-none">
-        <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-[#A87C2D]/35 bg-[#111827] text-xs font-bold tracking-widest text-[#F8F7F4] shadow-sm transition-transform duration-300 group-hover:scale-105 dark:border-[#D4AF6A]/45 dark:bg-[#111A2E] dark:text-[#D4AF6A]">
-          EBP
+        <span class="relative flex h-11 w-11 shrink-0 overflow-hidden rounded-full border-2 border-[#A87C2D]/60 bg-[#F8F7F4] shadow-sm transition-transform duration-300 group-hover:scale-105 dark:border-[#D4AF6A]/70 dark:bg-[#111A2E]">
+          <img
+            src="./assets/images/avatar-eko.jpg"
+            alt="Foto Eko Budi Prastiyo"
+            class="h-full w-full object-cover object-center"
+          />
         </span>
         <div class="hidden sm:block">
           <p class="text-sm font-bold tracking-tight text-[#111827] dark:text-[#F1F5F9]">Eko Budi Prastiyo</p>
@@ -432,7 +432,7 @@
             </p>
 
             <!-- Chronological Milestones (2015 -> 2026) -->
-            <ol class="journey-line mt-8 space-y-6">
+            <ol class="journey-line mt-7 space-y-4">
               <!-- 1. 2015 CV. Dian Reka Cipta -->
               <li class="relative pl-10">
                 <span class="journey-node" aria-hidden="true"></span>
@@ -478,22 +478,37 @@
                 </p>
               </li>
 
-              <!-- 4. 2019 PT Waskita Karya - Rukoh & Tapin -->
+              <!-- 4. 2019-2020 PT Waskita Karya - Bendungan Rukoh (Aceh) -->
               <li class="relative pl-10">
                 <span class="journey-node" aria-hidden="true"></span>
                 <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="font-mono text-sm font-bold text-[#F3D999]">2019</span>
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2019–2020</span>
                   <span class="rounded-md border border-sky-400/30 bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-sky-200">
-                    WASKITA INFRA 1 &amp; KSO
+                    WASKITA INFRA 1
                   </span>
                 </div>
-                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter BIM — Bendungan Rukoh Aceh &amp; DI Irigasi Tapin</h3>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter — Proyek Bendungan Rukoh Paket 2 (Aceh)</h3>
                 <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
-                  Pemodelan BIM, pemetaan drone fotogrametri, serta opname lapangan infrastruktur sumber daya air.
+                  Menyusun gambar kerja konstruksi dan dokumentasi teknis proyek bendungan di Aceh.
                 </p>
               </li>
 
-              <!-- 5. 2021 PT Avanindra Putra Jaya -->
+              <!-- 5. 2020-2021 PT Waskita Karya - DI Irigasi Tapin (Kalsel) -->
+              <li class="relative pl-10">
+                <span class="journey-node" aria-hidden="true"></span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2020–2021</span>
+                  <span class="rounded-md border border-sky-400/30 bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-sky-200">
+                    WASKITA INFRA 1
+                  </span>
+                </div>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter — Proyek DI Irigasi Tapin (Kalimantan Selatan)</h3>
+                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                  Pengolahan gambar kerja saluran irigasi, pemetaan drone fotogrametri, serta opname lapangan di Kalimantan Selatan.
+                </p>
+              </li>
+
+              <!-- 6. 2021 PT Avanindra Putra Jaya -->
               <li class="relative pl-10">
                 <span class="journey-node" aria-hidden="true"></span>
                 <div class="flex flex-wrap items-center gap-2.5">
@@ -508,7 +523,7 @@
                 </p>
               </li>
 
-              <!-- 6. 2022-2026 PT PP (Persero) Tbk -->
+              <!-- 7. 2022-2026 PT PP (Persero) Tbk -->
               <li class="relative pl-10">
                 <span class="journey-node" aria-hidden="true"></span>
                 <div class="flex flex-wrap items-center gap-2.5">
@@ -518,14 +533,48 @@
                   </span>
                 </div>
                 <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter — Proyek Strategis Nasional IKN &amp; Jembatan Aceh</h3>
-                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
-                  Jalan KIPP Tahap 1, Dermaga Logistik, Bandara VVIP, Jalan Yudikatif (IKN), serta Jembatan Teupin Mane &amp; Werlah (Aceh).
-                </p>
+                <ul class="mt-2.5 space-y-1.5">
+                  <li class="journey-project-row flex items-center justify-between gap-3 rounded-lg px-3 py-1.5 text-xs sm:text-sm">
+                    <span class="flex items-center gap-2 font-semibold text-white">
+                      <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span>
+                      <span>Jalan KIPP Tahap 1</span>
+                    </span>
+                    <span class="shrink-0 font-mono text-[11px] text-[#E7C67E]">IKN • 2022–2023</span>
+                  </li>
+                  <li class="journey-project-row flex items-center justify-between gap-3 rounded-lg px-3 py-1.5 text-xs sm:text-sm">
+                    <span class="flex items-center gap-2 font-semibold text-white">
+                      <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span>
+                      <span>Dermaga Logistik</span>
+                    </span>
+                    <span class="shrink-0 font-mono text-[11px] text-[#E7C67E]">IKN • 2022–2023</span>
+                  </li>
+                  <li class="journey-project-row flex items-center justify-between gap-3 rounded-lg px-3 py-1.5 text-xs sm:text-sm">
+                    <span class="flex items-center gap-2 font-semibold text-white">
+                      <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D4AF6A]"></span>
+                      <span>Bandara VVIP</span>
+                    </span>
+                    <span class="shrink-0 font-mono text-[11px] text-[#E7C67E]">IKN • 2023–2025</span>
+                  </li>
+                  <li class="journey-project-row flex items-center justify-between gap-3 rounded-lg px-3 py-1.5 text-xs sm:text-sm">
+                    <span class="flex items-center gap-2 font-semibold text-white">
+                      <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D4AF6A]"></span>
+                      <span>Jalan Yudikatif (IKN)</span>
+                    </span>
+                    <span class="shrink-0 font-mono text-[11px] text-[#E7C67E]">IKN • 2023–2025</span>
+                  </li>
+                  <li class="journey-project-row flex items-center justify-between gap-3 rounded-lg px-3 py-1.5 text-xs sm:text-sm">
+                    <span class="flex items-center gap-2 font-semibold text-white">
+                      <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span>
+                      <span>Jembatan Teupin Mane &amp; Werlah (Aceh)</span>
+                    </span>
+                    <span class="shrink-0 font-mono text-[11px] text-[#E7C67E]">Aceh • 2025–2026</span>
+                  </li>
+                </ul>
               </li>
             </ol>
 
             <!-- Editorial Quote Box -->
-            <blockquote class="journey-quote mt-8 flex items-start gap-3 rounded-2xl px-4 py-3.5 sm:px-5">
+            <blockquote class="journey-quote mt-7 flex items-start gap-3 rounded-2xl px-4 py-3.5 sm:px-5">
               <span class="select-none font-serif text-3xl font-bold leading-none text-[#D4AF6A]" aria-hidden="true">&ldquo;</span>
               <p class="text-xs italic leading-relaxed text-[#F1F5F9] sm:text-sm">
                 Terus bertumbuh, memberi nilai, dan memberi arti.
@@ -677,7 +726,7 @@
                   </span>
                   <h3 class="mt-2.5 text-xl font-bold text-[#111827] dark:text-[#F1F5F9]">PT Waskita Karya (Persero) Tbk</h3>
                   <p class="mt-0.5 text-sm font-medium text-[#475569] dark:text-[#94A3B8]">
-                    Drafter &amp; Drafter BIM • Infrastructure 1 Division (termasuk penugasan via PT Artha Gutawa Sejahtera, Mei 2017 – Nov 2021)
+                    Drafter • Infrastructure 1 Division (termasuk penugasan via PT Artha Gutawa Sejahtera, Mei 2017 – Nov 2021)
                   </p>
                 </div>
                 <span class="rounded-full border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1 text-xs font-semibold text-[#475569] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#94A3B8]">
@@ -696,7 +745,7 @@
                     Proyek Lanjutan Pembangunan DI Irigasi Tapin
                   </h4>
                   <p class="mt-2 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
-                    Bertugas sebagai <strong class="text-[#111827] dark:text-[#F1F5F9]">Drafter BIM</strong> pada Waskita–Adzka KSO (JO 70%), mendukung pemodelan konstruksi saluran irigasi, pengukuran lapangan, dan pemetaan drone.
+                    Bertugas sebagai <strong class="text-[#111827] dark:text-[#F1F5F9]">Drafter</strong> pada Waskita Infra 1, mendukung pengolahan gambar kerja saluran irigasi, pengukuran lapangan, dan pemetaan drone.
                   </p>
                 </div>
 
@@ -710,7 +759,7 @@
                     Proyek Pembangunan Bendungan Rukoh Paket 2
                   </h4>
                   <p class="mt-2 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
-                    Bertugas sebagai <strong class="text-[#111827] dark:text-[#F1F5F9]">Drafter BIM</strong> untuk proyek infrastruktur bendungan strategis di Aceh (tergabung pula dalam Quality &amp; Safety Team).
+                    Bertugas sebagai <strong class="text-[#111827] dark:text-[#F1F5F9]">Drafter</strong> untuk proyek infrastruktur bendungan strategis di Aceh (tergabung pula dalam Quality &amp; Safety Team).
                   </p>
                 </div>
 
@@ -1025,10 +1074,10 @@
             class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="sda"
             data-src="./assets/images/proyek-irigasi-tapin-drone.jpg"
-            data-badge="Waskita–Adzka KSO • Drone &amp; BIM"
-            data-title="Pemetaan Drone &amp; BIM — DI Irigasi Tapin"
+            data-badge="Waskita Infra 1 • Drone &amp; Fotogrametri"
+            data-title="Pemetaan Drone &amp; Fotogrametri — DI Irigasi Tapin"
             data-meta="Tapin, Kalimantan Selatan • Agu 2021 (Proyek 2020–2021)"
-            data-desc="Pengoperasian drone pemetaan udara di koridor saluran beton proyek lanjutan pembangunan Daerah Irigasi Tapin untuk pengolahan foto udara (Agisoft Fotogrametri) dan BIM."
+            data-desc="Pengoperasian drone pemetaan udara di koridor saluran beton proyek lanjutan pembangunan Daerah Irigasi Tapin untuk pengolahan foto udara (Agisoft Fotogrametri)."
           >
             <div class="relative aspect-[4/5] w-full overflow-hidden bg-[#E7E5E0] dark:bg-[#0B1120]">
               <img
@@ -1067,7 +1116,7 @@
             class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="sda"
             data-src="./assets/images/proyek-irigasi-tapin-opname.jpg"
-            data-badge="Waskita–Adzka KSO • QS Opname"
+            data-badge="Waskita Infra 1 • QS Opname"
             data-title="Pengukuran &amp; Opname Lapangan Saluran Irigasi"
             data-meta="Tapin, Kalimantan Selatan • 2020 – 2021"
             data-desc="Pencatatan data ukur dan verifikasi opname pekerjaan pasangan lining beton saluran irigasi di lapangan sebagai dasar backup volume tagihan."
@@ -1109,7 +1158,7 @@
             class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="sda"
             data-src="./assets/images/proyek-bendungan-rukoh-aceh.jpg"
-            data-badge="PT Waskita Karya • Drafter BIM"
+            data-badge="Waskita Infra 1 • Drafter"
             data-title="Proyek Pembangunan Bendungan Rukoh Paket 2"
             data-meta="Aceh • 2019 – 2020"
             data-desc="Dokumentasi resmi personil proyek PT Waskita Karya (Persero) Tbk dengan ID proyek Pembangunan Bendungan Rukoh Paket 2 serta lencana Quality and Safety Team."
@@ -1133,7 +1182,7 @@
                   Bendungan Rukoh Paket 2 (Aceh)
                 </h3>
                 <p class="mt-1.5 text-sm leading-relaxed text-[#475569] dark:text-[#94A3B8]">
-                  Penugasan sebagai Drafter BIM sekaligus bagian dari Quality &amp; Safety Team pada proyek bendungan di Aceh.
+                  Penugasan sebagai Drafter sekaligus bagian dari Quality &amp; Safety Team pada proyek bendungan di Aceh.
                 </p>
               </div>
               <p class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">
@@ -1306,12 +1355,57 @@
             <p class="mt-1.5 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
               Perangkat lunak desain teknik 2D/3D dan pemodelan informasi bangunan &amp; infrastruktur.
             </p>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">AutoCAD</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Civil 3D</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Revit</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">SketchUp</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">AI Desain DWG</span>
+            <div class="mt-5 flex flex-wrap gap-2.5">
+              <!-- AutoCAD -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#E51937] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 19L12 5l7 14" />
+                    <path d="M8.5 14h7" />
+                  </svg>
+                </span>
+                <span>AutoCAD</span>
+              </span>
+              <!-- Civil 3D -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#0696D7] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 16c3-4 6-6 9-4s6 2 9-4" />
+                    <path d="M3 20c4-3 7-4 10-2s5 1 8-3" />
+                    <circle cx="12" cy="7" r="2" />
+                  </svg>
+                </span>
+                <span>Civil 3D</span>
+              </span>
+              <!-- Revit -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#185ABD] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 19V5h6a4 4 0 0 1 0 8H7" />
+                    <path d="M13 13l5 6" />
+                  </svg>
+                </span>
+                <span>Revit</span>
+              </span>
+              <!-- SketchUp -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#E72B2D] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+                    <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
+                  </svg>
+                </span>
+                <span>SketchUp</span>
+              </span>
+              <!-- AI Desain DWG -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-gradient-to-br from-[#7C3AED] to-[#D4AF6A] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2l2.1 5.9L20 10l-5.9 2.1L12 18l-2.1-5.9L4 10l5.9-2.1L12 2zm6.5 13l1.1 2.9 2.9 1.1-2.9 1.1-1.1 2.9-1.1-2.9-2.9-1.1 2.9-1.1 1.1-2.9z" />
+                  </svg>
+                </span>
+                <span>AI Desain DWG</span>
+              </span>
             </div>
           </div>
 
@@ -1326,11 +1420,53 @@
             <p class="mt-1.5 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
               Akuisisi citra udara serta pengolahan dan penyesuaian data ukur lapangan.
             </p>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Pengoperasian Drone</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Agisoft Fotogrametri</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Pengolahan Data Ukur Surveyor</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Penyesuaian Data Ukur</span>
+            <div class="mt-5 flex flex-wrap gap-2.5">
+              <!-- Pengoperasian Drone -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#0EA5E9] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="6" cy="6" r="2.5" />
+                    <circle cx="18" cy="6" r="2.5" />
+                    <circle cx="6" cy="18" r="2.5" />
+                    <circle cx="18" cy="18" r="2.5" />
+                    <path d="M8 8l8 8M16 8l-8 8" />
+                    <rect x="10" y="10" width="4" height="4" rx="1" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <span>Pengoperasian Drone</span>
+              </span>
+              <!-- Agisoft Fotogrametri -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#10B981] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 3 21 19 3 19" />
+                    <circle cx="12" cy="14" r="2" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <span>Agisoft Fotogrametri</span>
+              </span>
+              <!-- Pengolahan Data Ukur Surveyor -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#D97706] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="6" />
+                    <path d="M12 3v4M12 17v4M3 12h4M17 12h4" />
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <span>Pengolahan Data Ukur Surveyor</span>
+              </span>
+              <!-- Penyesuaian Data Ukur -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#6366F1] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 7h16M4 17h16" />
+                    <circle cx="9" cy="7" r="2.2" fill="currentColor" />
+                    <circle cx="15" cy="17" r="2.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span>Penyesuaian Data Ukur</span>
+              </span>
             </div>
           </div>
 
@@ -1345,14 +1481,77 @@
             <p class="mt-1.5 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
               Dokumentasi gambar kerja lapangan, perhitungan volume terpasang, dan administrasi teknik.
             </p>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Shop Drawing</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Long &amp; Cross Section</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Gambar Struktur</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Bar Bending Schedule (BBS)</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Opname Lapangan</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Backup Volume &amp; Tagihan</span>
-              <span class="rounded-lg border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">Koordinasi Lapangan</span>
+            <div class="mt-5 flex flex-wrap gap-2.5">
+              <!-- Shop Drawing -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#2563EB] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 20L20 4v16H4z" />
+                    <path d="M11 16h5v-5" />
+                  </svg>
+                </span>
+                <span>Shop Drawing</span>
+              </span>
+              <!-- Long & Cross Section -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#0891B2] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 16l5-6 5 4 4-6 4 5" />
+                    <path d="M3 20h18" />
+                  </svg>
+                </span>
+                <span>Long &amp; Cross Section</span>
+              </span>
+              <!-- Gambar Struktur -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#475569] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 18h18M5 18L9 7l3 11 3-11 4 11M7 7h10" />
+                  </svg>
+                </span>
+                <span>Gambar Struktur</span>
+              </span>
+              <!-- Bar Bending Schedule (BBS) -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#B45309] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 6v12h12" />
+                    <path d="M10 14h8v-4h-5" />
+                  </svg>
+                </span>
+                <span>Bar Bending Schedule (BBS)</span>
+              </span>
+              <!-- Opname Lapangan -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#0D9488] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="6" y="4" width="12" height="16" rx="2" />
+                    <path d="M9.5 12l2 2 3.5-3.5" />
+                  </svg>
+                </span>
+                <span>Opname Lapangan</span>
+              </span>
+              <!-- Backup Volume & Tagihan (Excel Style) -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#107C41] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <path d="M4 10h16M10 4v16" />
+                    <path d="M13 13l4 4M17 13l-4 4" />
+                  </svg>
+                </span>
+                <span>Backup Volume &amp; Tagihan</span>
+              </span>
+              <!-- Koordinasi Lapangan -->
+              <span class="skill-badge inline-flex items-center gap-2 rounded-xl border border-[#E7E5E0] bg-[#F8F7F4] px-3 py-1.5 text-xs font-semibold text-[#111827] dark:border-[#1E293B] dark:bg-[#0B1120] dark:text-[#F1F5F9]">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#A87C2D] text-white shadow-sm" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 15h16M6 15a6 6 0 0 1 12 0" />
+                    <path d="M12 6v3" />
+                  </svg>
+                </span>
+                <span>Koordinasi Lapangan</span>
+              </span>
             </div>
           </div>
         </div>
@@ -1434,7 +1633,7 @@
               <span class="rounded bg-[#F8F7F4] px-2 py-0.5 text-[11px] font-medium text-[#475569] dark:bg-[#0B1120] dark:text-[#94A3B8]">Surat Keterangan</span>
             </div>
             <h3 class="mt-3 text-sm font-bold text-[#111827] dark:text-[#F1F5F9]">PT Artha Gutawa Sejahtera / Waskita Infra 1</h3>
-            <p class="mt-1 text-xs text-[#475569] dark:text-[#94A3B8]">Jabatan: Drafter &amp; Drafter BIM (termasuk Proyek Irigasi DI Tapin — Waskita–Adzka KSO)</p>
+            <p class="mt-1 text-xs text-[#475569] dark:text-[#94A3B8]">Jabatan: Drafter (termasuk penugasan Proyek Irigasi DI Tapin — Waskita Infra 1)</p>
             <p class="mt-3 border-t border-[#E7E5E0] pt-3 text-xs text-[#475569] dark:border-[#1E293B] dark:text-[#94A3B8]">
               Disahkan oleh: <strong class="text-[#111827] dark:text-[#F1F5F9]">Ir. Eko Sutrisno HP</strong> &amp; <strong class="text-[#111827] dark:text-[#F1F5F9]">RM. Willy Sofijul A</strong>
             </p>
