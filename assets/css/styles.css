@@ -197,7 +197,7 @@ html.dark .site-header.is-scrolled {
   overflow: hidden;
   background:
     radial-gradient(ellipse 55% 60% at 78% 42%, rgba(212, 175, 106, 0.22), transparent 68%),
-    linear-gradient(125deg, #06101E 0%, #09182D 52%, #0D1E36 100%);
+    linear-gradient(90deg, #071426 0%, #071426 48%, #0A1B33 100%);
   border: 1px solid rgba(212, 175, 106, 0.28);
   box-shadow: 0 28px 65px -24px rgba(4, 10, 22, 0.72);
 }
@@ -242,10 +242,11 @@ html.dark .site-header.is-scrolled {
       linear-gradient(
         90deg,
         #071426 0%,
-        rgba(7, 20, 38, 0.94) 16%,
-        rgba(7, 20, 38, 0.62) 42%,
-        rgba(7, 20, 38, 0.14) 72%,
-        rgba(7, 20, 38, 0.35) 100%
+        #071426 8%,
+        rgba(7, 20, 38, 0.92) 22%,
+        rgba(7, 20, 38, 0.52) 48%,
+        rgba(7, 20, 38, 0.12) 76%,
+        rgba(7, 20, 38, 0.30) 100%
       ),
       linear-gradient(
         to top,
@@ -304,6 +305,34 @@ html.dark .site-header.is-scrolled {
   background: rgba(7, 20, 38, 0.72);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+}
+
+.journey-project-row {
+  border: 1px solid rgba(212, 175, 106, 0.22);
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.journey-project-row:hover {
+  transform: translateX(3px);
+  border-color: rgba(212, 175, 106, 0.55);
+  background: rgba(212, 175, 106, 0.1);
+}
+
+.skill-badge {
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.skill-badge:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-gold);
+  box-shadow: 0 8px 18px -10px rgba(168, 124, 45, 0.45);
+}
+
+html.dark .skill-badge:hover {
+  box-shadow: 0 8px 20px -10px rgba(212, 175, 106, 0.35);
 }
 
 /* Scroll Reveal Animations */
