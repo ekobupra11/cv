@@ -102,7 +102,106 @@
   }
 
   // --------------------------------------------------------------------------
-  // 4. Scroll Reveal Observer
+  // 4. Scroll-Driven Dynamic Ambient Background Switcher & Parallax
+  // --------------------------------------------------------------------------
+  const bgStage = document.getElementById('ambient-bg-stage');
+  const bgSlides = Array.from(document.querySelectorAll('#ambient-bg-stage .bg-slide'));
+  const sceneDots = Array.from(document.querySelectorAll('.bg-scene-indicator .scene-dot'));
+  const sceneCounter = document.getElementById('bg-scene-counter');
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const sectionSlideMap = {
+    tentang: 0,
+    'career-journey': 1,
+    pengalaman: 1,
+    portofolio: 2,
+    keahlian: 3,
+    referensi: 4,
+    kontak: 4,
+  };
+
+  let activeSlideIndex = 0;
+
+  function setActiveBgSlide(index) {
+    if (!bgSlides.length) return;
+    const bounded = Math.max(0, Math.min(index, bgSlides.length - 1));
+    if (bounded === activeSlideIndex && bgSlides[bounded].classList.contains('is-active')) {
+      return;
+    }
+    activeSlideIndex = bounded;
+
+    bgSlides.forEach(function (slide, idx) {
+      slide.classList.toggle('is-active', idx === bounded);
+    });
+
+    sceneDots.forEach(function (dot, idx) {
+      dot.classList.toggle('is-active', idx === bounded);
+    });
+
+    if (sceneCounter) {
+      sceneCounter.textContent = '0' + (bounded + 1) + ' / 0' + bgSlides.length;
+    }
+  }
+
+  if (bgSlides.length) {
+    setActiveBgSlide(0);
+
+    if ('IntersectionObserver' in window && sections.length) {
+      const bgObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              if (id && Object.prototype.hasOwnProperty.call(sectionSlideMap, id)) {
+                setActiveBgSlide(sectionSlideMap[id]);
+              }
+            }
+          });
+        },
+        { rootMargin: '-40% 0px -45% 0px', threshold: 0 }
+      );
+      sections.forEach(function (sec) {
+        bgObserver.observe(sec);
+      });
+    }
+
+    // Smooth requestAnimationFrame scroll parallax + scroll-progress fallback
+    let parallaxTicking = false;
+
+    function updateScrollEffects() {
+      parallaxTicking = false;
+      const docHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+
+      if (!prefersReducedMotion && bgStage) {
+        const offsetPx = (progress - 0.5) * -48; // -24px to +24px gentle glide
+        bgStage.style.setProperty('--parallax-y', offsetPx.toFixed(1) + 'px');
+      }
+
+      // Fallback if IntersectionObserver hasn't fired (e.g., instant jump to bottom)
+      if (progress <= 0.04) {
+        setActiveBgSlide(0);
+      } else if (progress >= 0.96) {
+        setActiveBgSlide(bgSlides.length - 1);
+      }
+    }
+
+    window.addEventListener(
+      'scroll',
+      function () {
+        if (!parallaxTicking) {
+          parallaxTicking = true;
+          window.requestAnimationFrame(updateScrollEffects);
+        }
+      },
+      { passive: true }
+    );
+  }
+
+  // --------------------------------------------------------------------------
+  // 5. Scroll Reveal Observer
   // --------------------------------------------------------------------------
   const revealEls = Array.from(document.querySelectorAll('.reveal'));
   if ('IntersectionObserver' in window && revealEls.length) {
@@ -127,7 +226,7 @@
   }
 
   // --------------------------------------------------------------------------
-  // 5. Portfolio Category Filter & Lightbox Modal
+  // 6. Portfolio Category Filter & Lightbox Modal
   // --------------------------------------------------------------------------
   const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
   const portfolioCards = Array.from(document.querySelectorAll('.portfolio-card'));
@@ -272,7 +371,7 @@
   });
 
   // --------------------------------------------------------------------------
-  // 6. Copy to Clipboard & Print Action
+  // 7. Copy to Clipboard & Print Action
   // --------------------------------------------------------------------------
   const toast = document.getElementById('copy-toast');
   const toastText = document.getElementById('copy-toast-text');
