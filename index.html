@@ -23,13 +23,13 @@
   -->
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="id_ID" />
-  <meta property="og:url" content="https://ekobupra11.github.io/cv/" />
+  <meta property="og:url" content="https://cv-ekobupra.vercel.app/" />
   <meta property="og:title" content="Eko Budi Prastiyo — Drafter Infrastruktur, BIM &amp; QS Data Ukur" />
   <meta
     property="og:description"
     content="11 tahun pengalaman (2015–2026) di proyek infrastruktur strategis nasional (IKN, Aceh, Kalimantan Selatan, Jawa Tengah, NTT). Ahli Shop Drawing, Long &amp; Cross Section, BIM, Drone Fotogrametri, dan Opname Lapangan."
   />
-  <meta property="og:image" content="https://ekobupra11.github.io/cv/assets/images/hero-bandara-vvip-ikn.jpg" />
+  <meta property="og:image" content="https://cv-ekobupra.vercel.app/assets/images/hero-bandara-vvip-ikn.jpg" />
   <meta property="og:image:alt" content="Eko Budi Prastiyo di Proyek Bandara VVIP IKN" />
 
   <meta name="twitter:card" content="summary_large_image" />
@@ -38,7 +38,7 @@
     name="twitter:description"
     content="Portofolio resmi &amp; CV Eko Budi Prastiyo — Drafter Infrastruktur, BIM &amp; Quantity Surveyor Data Ukur."
   />
-  <meta name="twitter:image" content="https://ekobupra11.github.io/cv/assets/images/hero-bandara-vvip-ikn.jpg" />
+  <meta name="twitter:image" content="https://cv-ekobupra.vercel.app/assets/images/hero-bandara-vvip-ikn.jpg" />
 
   <meta name="theme-color" content="#F8F7F4" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0B1120" media="(prefers-color-scheme: dark)" />
@@ -101,7 +101,31 @@
   <!-- Custom Styles -->
   <link rel="stylesheet" href="./assets/css/styles.css" />
 </head>
-<body class="bg-[#F8F7F4] text-[#111827] dark:bg-[#0B1120] dark:text-[#F1F5F9] selection:bg-[#A87C2D]/20 selection:text-[#A87C2D] dark:selection:bg-[#D4AF6A]/25 dark:selection:text-[#D4AF6A]">
+<body class="bg-transparent text-[#111827] dark:text-[#F1F5F9] selection:bg-[#A87C2D]/20 selection:text-[#A87C2D] dark:selection:bg-[#D4AF6A]/25 dark:selection:text-[#D4AF6A]">
+
+  <!-- =======================================================================
+       DYNAMIC SCROLL-DRIVEN AMBIENT PHOTO BACKGROUND STAGE
+       ======================================================================= -->
+  <div id="ambient-bg-stage" aria-hidden="true">
+    <div class="bg-slide is-active" data-bg-slide="0" style="background-image: url('./assets/images/bg-review-gambar-jembatan.jpg');"></div>
+    <div class="bg-slide" data-bg-slide="1" style="background-image: url('./assets/images/proyek-jembatan-teupin-mane.jpg');"></div>
+    <div class="bg-slide" data-bg-slide="2" style="background-image: url('./assets/images/bg-briefing-teknis.jpg');"></div>
+    <div class="bg-slide" data-bg-slide="3" style="background-image: url('./assets/images/bg-tim-lapangan-pp.jpg');"></div>
+    <div class="bg-slide" data-bg-slide="4" style="background-image: url('./assets/images/bg-survei-lapangan.jpg');"></div>
+    <div class="ambient-scrim"></div>
+  </div>
+
+  <!-- Subtle Scroll Scene Indicator (Desktop XL+) -->
+  <div class="bg-scene-indicator no-print hidden xl:flex" aria-hidden="true">
+    <div class="flex items-center gap-1.5">
+      <span class="scene-dot is-active"></span>
+      <span class="scene-dot"></span>
+      <span class="scene-dot"></span>
+      <span class="scene-dot"></span>
+      <span class="scene-dot"></span>
+    </div>
+    <span id="bg-scene-counter" class="font-mono text-[11px] font-semibold tracking-wider text-[#475569] dark:text-[#D4AF6A]">01 / 05</span>
+  </div>
 
   <!-- =======================================================================
        1. STICKY NAVBAR
@@ -120,8 +144,9 @@
       </a>
 
       <!-- Center Quick Navigation (Desktop) -->
-      <nav aria-label="Navigasi utama" class="hidden items-center gap-6 lg:flex">
+      <nav aria-label="Navigasi utama" class="hidden items-center gap-5 lg:flex">
         <a href="#tentang" class="nav-link text-sm font-medium text-[#475569] transition-colors hover:text-[#111827] dark:text-[#94A3B8] dark:hover:text-[#F1F5F9]">Tentang</a>
+        <a href="#career-journey" class="nav-link text-sm font-medium text-[#475569] transition-colors hover:text-[#111827] dark:text-[#94A3B8] dark:hover:text-[#F1F5F9]">Perjalanan</a>
         <a href="#pengalaman" class="nav-link text-sm font-medium text-[#475569] transition-colors hover:text-[#111827] dark:text-[#94A3B8] dark:hover:text-[#F1F5F9]">Pengalaman</a>
         <a href="#portofolio" class="nav-link text-sm font-medium text-[#475569] transition-colors hover:text-[#111827] dark:text-[#94A3B8] dark:hover:text-[#F1F5F9]">Portofolio</a>
         <a href="#keahlian" class="nav-link text-sm font-medium text-[#475569] transition-colors hover:text-[#111827] dark:text-[#94A3B8] dark:hover:text-[#F1F5F9]">Keahlian</a>
@@ -180,6 +205,7 @@
     <div id="mobile-menu" class="hidden border-t border-[#E7E5E0] bg-[#F8F7F4]/95 px-4 py-4 backdrop-blur-md dark:border-[#1E293B] dark:bg-[#0B1120]/95 lg:hidden">
       <nav aria-label="Navigasi seluler" class="flex flex-col gap-1">
         <a href="#tentang" class="rounded-lg px-3 py-2.5 text-sm font-medium text-[#111827] hover:bg-white dark:text-[#F1F5F9] dark:hover:bg-[#111A2E]">Tentang</a>
+        <a href="#career-journey" class="rounded-lg px-3 py-2.5 text-sm font-medium text-[#111827] hover:bg-white dark:text-[#F1F5F9] dark:hover:bg-[#111A2E]">Career Journey</a>
         <a href="#pengalaman" class="rounded-lg px-3 py-2.5 text-sm font-medium text-[#111827] hover:bg-white dark:text-[#F1F5F9] dark:hover:bg-[#111A2E]">Pengalaman Kerja</a>
         <a href="#portofolio" class="rounded-lg px-3 py-2.5 text-sm font-medium text-[#111827] hover:bg-white dark:text-[#F1F5F9] dark:hover:bg-[#111A2E]">Galeri Proyek</a>
         <a href="#keahlian" class="rounded-lg px-3 py-2.5 text-sm font-medium text-[#111827] hover:bg-white dark:text-[#F1F5F9] dark:hover:bg-[#111A2E]">Keahlian &amp; Tools</a>
@@ -191,7 +217,7 @@
     </div>
   </header>
 
-  <main>
+  <main class="relative z-10">
     <!-- =====================================================================
          2. HERO SECTION
          ===================================================================== -->
@@ -315,25 +341,25 @@
              3. HIGHLIGHT PENCAPAIAN (4 Key Metric Cards)
              =================================================================== -->
         <div class="mt-14 grid grid-cols-2 gap-4 lg:mt-16 lg:grid-cols-4 lg:gap-5">
-          <div class="print-card reveal is-visible rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal is-visible rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <p class="font-mono text-2xl font-bold tracking-tight text-[#A87C2D] dark:text-[#D4AF6A] sm:text-3xl">11 Tahun</p>
             <p class="mt-1 text-sm font-semibold text-[#111827] dark:text-[#F1F5F9]">Pengalaman Konstruksi</p>
             <p class="mt-0.5 text-xs text-[#475569] dark:text-[#94A3B8]">Aktif berkarya sejak 2015 – 2026</p>
           </div>
 
-          <div class="print-card reveal is-visible rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal is-visible rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <p class="font-mono text-2xl font-bold tracking-tight text-[#A87C2D] dark:text-[#D4AF6A] sm:text-3xl">11 Proyek</p>
             <p class="mt-1 text-sm font-semibold text-[#111827] dark:text-[#F1F5F9]">Portofolio Lapangan</p>
             <p class="mt-0.5 text-xs text-[#475569] dark:text-[#94A3B8]">Bandara, dermaga, bendungan, irigasi, jembatan &amp; gedung</p>
           </div>
 
-          <div class="print-card reveal is-visible rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal is-visible rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <p class="font-mono text-2xl font-bold tracking-tight text-[#A87C2D] dark:text-[#D4AF6A] sm:text-3xl">5 Provinsi</p>
             <p class="mt-1 text-sm font-semibold text-[#111827] dark:text-[#F1F5F9]">Jangkauan Penugasan</p>
             <p class="mt-0.5 text-xs text-[#475569] dark:text-[#94A3B8]">IKN (Kaltim), Aceh, Kalsel, Jateng &amp; NTT</p>
           </div>
 
-          <div class="print-card reveal is-visible rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal is-visible rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <p class="font-mono text-2xl font-bold tracking-tight text-[#A87C2D] dark:text-[#D4AF6A] sm:text-3xl">2 BUMN Karya</p>
             <p class="mt-1 text-sm font-semibold text-[#111827] dark:text-[#F1F5F9]">Rekam Jejak Utama</p>
             <p class="mt-0.5 text-xs text-[#475569] dark:text-[#94A3B8]">PT PP (Persero) Tbk &amp; PT Waskita Karya (Persero) Tbk</p>
@@ -342,7 +368,7 @@
 
         <!-- Core Competencies Summary (from Ringkasan Pribadi CV p.2) -->
         <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white/75 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/75">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">01 / GAMBAR KERJA</span>
             <h2 class="mt-2 text-sm font-bold text-[#111827] dark:text-[#F1F5F9]">Shop Drawing, Struktur &amp; BBS</h2>
             <p class="mt-1.5 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
@@ -350,7 +376,7 @@
             </p>
           </div>
 
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white/75 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/75">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">02 / PROFIL UKUR</span>
             <h2 class="mt-2 text-sm font-bold text-[#111827] dark:text-[#F1F5F9]">Long Section &amp; Cross Section</h2>
             <p class="mt-1.5 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
@@ -358,7 +384,7 @@
             </p>
           </div>
 
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white/75 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/75">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">03 / DATA SURVEI</span>
             <h2 class="mt-2 text-sm font-bold text-[#111827] dark:text-[#F1F5F9]">Penyesuaian Data Ukur</h2>
             <p class="mt-1.5 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
@@ -366,12 +392,145 @@
             </p>
           </div>
 
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white/75 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/75">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">04 / QUANTITY SURVEYOR</span>
             <h2 class="mt-2 text-sm font-bold text-[#111827] dark:text-[#F1F5F9]">Opname &amp; Backup Tagihan</h2>
             <p class="mt-1.5 text-xs leading-relaxed text-[#475569] dark:text-[#94A3B8]">
               Terbiasa menghitung opname progres pekerjaan di lapangan serta menyusun dokumen <em>backup</em> volume tagihan proyek.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3B. EDITORIAL CAREER JOURNEY SHOWCASE (Inspired by Reference Style)
+         ===================================================================== -->
+    <section id="career-journey" class="border-b border-[#E7E5E0] py-16 dark:border-[#1E293B] sm:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="career-journey-card reveal rounded-3xl">
+          <!-- Right / Top Atmospheric Field Portrait (Foto #2) -->
+          <div class="career-journey-photo h-80 sm:h-[26rem] md:h-[28rem] lg:h-auto">
+            <img
+              src="./assets/images/proyek-bandara-vvip-ikn.jpg"
+              alt="Eko Budi Prastiyo membawa helm dan gulungan gambar kerja di Bandara VVIP IKN"
+              class="h-full w-full"
+            />
+            <div class="career-journey-photo-fade"></div>
+          </div>
+
+          <!-- Editorial Content & Glowing Golden Vertical Timeline -->
+          <div class="relative z-10 max-w-xl p-6 sm:p-10 lg:max-w-2xl lg:p-12">
+            <p class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF6A]">
+              Jejak Langkah Profesional
+            </p>
+            <h2 class="mt-2 text-3xl font-extrabold uppercase tracking-tight text-white sm:text-4xl lg:text-[2.6rem]">
+              CAREER JOURNEY
+            </h2>
+            <p class="mt-2 text-sm font-medium leading-relaxed text-[#E7C67E] sm:text-base">
+              Setiap langkah adalah pembelajaran, setiap pengalaman adalah bekal.
+            </p>
+
+            <!-- Chronological Milestones (2015 -> 2026) -->
+            <ol class="journey-line mt-8 space-y-6">
+              <!-- 1. 2015 CV. Dian Reka Cipta -->
+              <li class="relative pl-10">
+                <span class="journey-node" aria-hidden="true"></span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2015</span>
+                  <span class="rounded-md border border-white/15 bg-white/10 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-white">
+                    DRC • CV. DIAN REKA CIPTA
+                  </span>
+                </div>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter — Konsultan Perencana &amp; Pengawas</h3>
+                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                  Memulai karier sebagai Drafter konstruksi di Purwodadi, Kabupaten Grobogan.
+                </p>
+              </li>
+
+              <!-- 2. 2015 PT Waskita Karya - Kupang -->
+              <li class="relative pl-10">
+                <span class="journey-node" aria-hidden="true"></span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2015</span>
+                  <span class="rounded-md border border-sky-400/30 bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-sky-200">
+                    PT WASKITA KARYA (PERSERO) TBK
+                  </span>
+                </div>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter — Proyek Gedung Poltek Kupang (Tahap I)</h3>
+                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                  Menyusun gambar kerja konstruksi gedung pada Divisi Regional Timur Cabang NTT.
+                </p>
+              </li>
+
+              <!-- 3. 2016 PT Waskita Karya - Batang Alai -->
+              <li class="relative pl-10">
+                <span class="journey-node" aria-hidden="true"></span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2016</span>
+                  <span class="rounded-md border border-sky-400/30 bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-sky-200">
+                    PT WASKITA KARYA • KALSEL
+                  </span>
+                </div>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter — Proyek DI Irigasi Batang Alai</h3>
+                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                  Mengolah gambar teknis jaringan irigasi dan profil memanjang/melintang di Kalimantan Selatan.
+                </p>
+              </li>
+
+              <!-- 4. 2019 PT Waskita Karya - Rukoh & Tapin -->
+              <li class="relative pl-10">
+                <span class="journey-node" aria-hidden="true"></span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2019</span>
+                  <span class="rounded-md border border-sky-400/30 bg-sky-500/15 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-sky-200">
+                    WASKITA INFRA 1 &amp; KSO
+                  </span>
+                </div>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter BIM — Bendungan Rukoh Aceh &amp; DI Irigasi Tapin</h3>
+                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                  Pemodelan BIM, pemetaan drone fotogrametri, serta opname lapangan infrastruktur sumber daya air.
+                </p>
+              </li>
+
+              <!-- 5. 2021 PT Avanindra Putra Jaya -->
+              <li class="relative pl-10">
+                <span class="journey-node" aria-hidden="true"></span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2021</span>
+                  <span class="rounded-md border border-amber-400/30 bg-amber-500/15 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-amber-200">
+                    PT AVANINDRA PUTRA JAYA
+                  </span>
+                </div>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Koordinator Lapangan — Perumahan Komplek Kendal</h3>
+                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                  Memimpin koordinasi pelaksanaan konstruksi dan kesesuaian gambar rencana di Jawa Tengah.
+                </p>
+              </li>
+
+              <!-- 6. 2022-2026 PT PP (Persero) Tbk -->
+              <li class="relative pl-10">
+                <span class="journey-node" aria-hidden="true"></span>
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-mono text-sm font-bold text-[#F3D999]">2022–2026</span>
+                  <span class="rounded-md border border-emerald-400/35 bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-emerald-200">
+                    PT PP (PERSERO) TBK • IKN &amp; ACEH
+                  </span>
+                </div>
+                <h3 class="mt-1.5 text-base font-bold text-[#D4AF6A]">Drafter — Proyek Strategis Nasional IKN &amp; Jembatan Aceh</h3>
+                <p class="mt-0.5 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                  Jalan KIPP Tahap 1, Dermaga Logistik, Bandara VVIP, Jalan Yudikatif (IKN), serta Jembatan Teupin Mane &amp; Werlah (Aceh).
+                </p>
+              </li>
+            </ol>
+
+            <!-- Editorial Quote Box -->
+            <blockquote class="journey-quote mt-8 flex items-start gap-3 rounded-2xl px-4 py-3.5 sm:px-5">
+              <span class="select-none font-serif text-3xl font-bold leading-none text-[#D4AF6A]" aria-hidden="true">&ldquo;</span>
+              <p class="text-xs italic leading-relaxed text-[#F1F5F9] sm:text-sm">
+                Terus bertumbuh, memberi nilai, dan memberi arti.
+              </p>
+            </blockquote>
           </div>
         </div>
       </div>
@@ -401,7 +560,7 @@
               <span class="h-1.5 w-1.5 rounded-full bg-[#A87C2D] dark:bg-[#D4AF6A] sm:h-2 sm:w-2"></span>
             </span>
 
-            <div class="print-card rounded-2xl border border-[#E7E5E0] bg-white p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E] sm:p-8">
+            <div class="print-card glass-card rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80 sm:p-8">
               <div class="flex flex-wrap items-start justify-between gap-3 border-b border-[#E7E5E0] pb-5 dark:border-[#1E293B]">
                 <div>
                   <span class="inline-flex items-center rounded-md bg-[#A87C2D]/10 px-2.5 py-1 font-mono text-xs font-semibold text-[#8A631E] dark:bg-[#D4AF6A]/15 dark:text-[#D4AF6A]">
@@ -485,7 +644,7 @@
               <span class="h-1.5 w-1.5 rounded-full bg-[#A87C2D] dark:bg-[#D4AF6A] sm:h-2 sm:w-2"></span>
             </span>
 
-            <div class="print-card rounded-2xl border border-[#E7E5E0] bg-white p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E] sm:p-8">
+            <div class="print-card glass-card rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80 sm:p-8">
               <div class="flex flex-wrap items-start justify-between gap-3">
                 <div>
                   <span class="inline-flex items-center rounded-md bg-[#A87C2D]/10 px-2.5 py-1 font-mono text-xs font-semibold text-[#8A631E] dark:bg-[#D4AF6A]/15 dark:text-[#D4AF6A]">
@@ -510,7 +669,7 @@
               <span class="h-1.5 w-1.5 rounded-full bg-[#A87C2D] dark:bg-[#D4AF6A] sm:h-2 sm:w-2"></span>
             </span>
 
-            <div class="print-card rounded-2xl border border-[#E7E5E0] bg-white p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E] sm:p-8">
+            <div class="print-card glass-card rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80 sm:p-8">
               <div class="flex flex-wrap items-start justify-between gap-3 border-b border-[#E7E5E0] pb-5 dark:border-[#1E293B]">
                 <div>
                   <span class="inline-flex items-center rounded-md bg-[#A87C2D]/10 px-2.5 py-1 font-mono text-xs font-semibold text-[#8A631E] dark:bg-[#D4AF6A]/15 dark:text-[#D4AF6A]">
@@ -592,7 +751,7 @@
               <span class="h-1.5 w-1.5 rounded-full bg-[#A87C2D] dark:bg-[#D4AF6A] sm:h-2 sm:w-2"></span>
             </span>
 
-            <div class="print-card rounded-2xl border border-[#E7E5E0] bg-white p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E] sm:p-8">
+            <div class="print-card glass-card rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80 sm:p-8">
               <div class="flex flex-wrap items-start justify-between gap-3">
                 <div>
                   <span class="inline-flex items-center rounded-md bg-[#A87C2D]/10 px-2.5 py-1 font-mono text-xs font-semibold text-[#8A631E] dark:bg-[#D4AF6A]/15 dark:text-[#D4AF6A]">
@@ -632,8 +791,8 @@
 
           <!-- Filter Buttons -->
           <div id="portfolio-filters" class="reveal flex flex-wrap gap-2" role="group" aria-label="Filter kategori proyek">
-            <button type="button" data-filter="all" aria-pressed="true" class="filter-btn rounded-full border border-[#E7E5E0] bg-white px-4 py-2 text-xs font-semibold text-[#475569] transition-colors hover:border-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E] dark:text-[#94A3B8]">
-              Semua (10)
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-btn rounded-full border border-[#E7E5E0] bg-white/85 px-4 py-2 text-xs font-semibold text-[#475569] transition-colors hover:border-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/85 dark:text-[#94A3B8]">
+              Semua (11)
             </button>
             <button type="button" data-filter="ikn" aria-pressed="false" class="filter-btn rounded-full border border-[#E7E5E0] bg-white px-4 py-2 text-xs font-semibold text-[#475569] transition-colors hover:border-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E] dark:text-[#94A3B8]">
               Proyek IKN
@@ -653,7 +812,7 @@
           <!-- 1. Dermaga Logistik IKN (Featured Bento Card on Desktop) -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E] sm:col-span-2 lg:col-span-2"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80 sm:col-span-2 lg:col-span-2"
             data-category="ikn"
             data-src="./assets/images/proyek-dermaga-logistik-ikn.jpg"
             data-badge="PT PP (Persero) Tbk • IKN"
@@ -695,7 +854,7 @@
           <!-- 2. Bandara VVIP IKN (Full Runway) -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="ikn"
             data-src="./assets/images/proyek-bandara-vvip-ikn.jpg"
             data-badge="PP–BAP–RE KSO • IKN"
@@ -734,14 +893,56 @@
             </div>
           </button>
 
-          <!-- 3. Jembatan Aceh (Night Bridge Rebar) -->
+          <!-- 3. Jembatan Teupin Mane (Foto #3 - Review Shop Drawing di Depan Abutment & Rangka Baja) -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
+            data-category="jembatan-tim"
+            data-src="./assets/images/proyek-jembatan-teupin-mane.jpg"
+            data-badge="PT PP (Persero) Tbk • Aceh"
+            data-title="Proyek Jembatan Teupin Mane (Aceh)"
+            data-meta="Penanganan Tanggap Darurat Jalan Kota, Aceh • 2025 – 2026"
+            data-desc="Koordinasi dan pemeriksaan gambar kerja (shop drawing) di lapangan tepat di depan tulangan abutment dan struktur rangka baja Jembatan Teupin Mane, Aceh."
+          >
+            <div class="relative aspect-[4/5] w-full overflow-hidden bg-[#E7E5E0] dark:bg-[#0B1120]">
+              <img
+                src="./assets/images/proyek-jembatan-teupin-mane.jpg"
+                alt="Eko Budi Prastiyo memeriksa gambar kerja di depan abutment dan struktur rangka baja Jembatan Teupin Mane Aceh"
+                loading="lazy"
+                class="h-full w-full object-cover object-top"
+              />
+              <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent p-4">
+                <span class="inline-flex items-center rounded-full bg-white/90 px-3 py-1 font-mono text-[11px] font-semibold text-[#111827]">
+                  Jembatan Teupin Mane • 2025–2026
+                </span>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-5">
+              <div>
+                <h3 class="text-base font-bold text-[#111827] transition-colors group-hover:text-[#A87C2D] dark:text-[#F1F5F9] dark:group-hover:text-[#D4AF6A]">
+                  Proyek Jembatan Teupin Mane
+                </h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-[#475569] dark:text-[#94A3B8]">
+                  Review gambar kerja (shop drawing) di depan tulangan abutment dan struktur rangka baja jembatan di Aceh.
+                </p>
+              </div>
+              <p class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">
+                <span>Perbesar dokumentasi</span>
+                <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M20.25 20.25h-4.5m4.5 0v-4.5m0 4.5L15 15" />
+                </svg>
+              </p>
+            </div>
+          </button>
+
+          <!-- 4. Jembatan Aceh (Night Bridge Rebar) -->
+          <button
+            type="button"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="jembatan-tim"
             data-src="./assets/images/proyek-jembatan-aceh.jpg"
             data-badge="PT PP (Persero) Tbk • Aceh"
-            data-title="Proyek Jembatan Teupin Mane &amp; Jembatan Werlah"
+            data-title="Pekerjaan Malam — Jembatan Teupin Mane &amp; Werlah"
             data-meta="Penanganan Tanggap Darurat Jalan Kota, Aceh • 2025 – 2026"
             data-desc="Dokumentasi pekerjaan pembesian lantai jembatan rangka baja pada malam hari dalam penugasan penanganan tanggap darurat jalan kota di Aceh."
           >
@@ -761,7 +962,7 @@
             <div class="flex flex-1 flex-col justify-between p-5">
               <div>
                 <h3 class="text-base font-bold text-[#111827] transition-colors group-hover:text-[#A87C2D] dark:text-[#F1F5F9] dark:group-hover:text-[#D4AF6A]">
-                  Jembatan Teupin Mane &amp; Werlah
+                  Pekerjaan Malam — Jembatan Aceh
                 </h3>
                 <p class="mt-1.5 text-sm leading-relaxed text-[#475569] dark:text-[#94A3B8]">
                   Inspeksi konstruksi pembesian lantai jembatan dan struktur rangka baja pada program tanggap darurat di Aceh.
@@ -779,7 +980,7 @@
           <!-- 4. KIPP Tahap 1 IKN (Tall Official Card - contain framing so KIPP 1 text & logo never clip) -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="ikn"
             data-src="./assets/images/proyek-kipp-1-ikn.jpg"
             data-badge="PT PP (Persero) Tbk • Infra 1"
@@ -821,7 +1022,7 @@
           <!-- 5. Irigasi Tapin Drone Mapping -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="sda"
             data-src="./assets/images/proyek-irigasi-tapin-drone.jpg"
             data-badge="Waskita–Adzka KSO • Drone &amp; BIM"
@@ -863,7 +1064,7 @@
           <!-- 6. Irigasi Tapin Opname Lapangan -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="sda"
             data-src="./assets/images/proyek-irigasi-tapin-opname.jpg"
             data-badge="Waskita–Adzka KSO • QS Opname"
@@ -905,7 +1106,7 @@
           <!-- 7. Bendungan Rukoh Paket 2 Aceh -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="sda"
             data-src="./assets/images/proyek-bendungan-rukoh-aceh.jpg"
             data-badge="PT Waskita Karya • Drafter BIM"
@@ -947,7 +1148,7 @@
           <!-- 8. Bandara VVIP IKN Field Close-up -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="ikn"
             data-src="./assets/images/hero-bandara-vvip-ikn.jpg"
             data-badge="PP–BAP–RE KSO • IKN"
@@ -989,7 +1190,7 @@
           <!-- 9. Koordinasi Tim Lapangan (Waskita) -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80"
             data-category="jembatan-tim sda"
             data-src="./assets/images/proyek-tim-lapangan-waskita.jpg"
             data-badge="PT Waskita Karya • Koordinasi"
@@ -1031,7 +1232,7 @@
           <!-- 10. Kolaborasi Tim Proyek Waskita -->
           <button
             type="button"
-            class="portfolio-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0] bg-white text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E] sm:col-span-2 lg:col-span-2"
+            class="portfolio-card glass-card reveal group flex flex-col overflow-hidden rounded-2xl border border-[#E7E5E0]/90 bg-white/85 text-left shadow-sm focus:outline-none focus:ring-2 focus:ring-[#A87C2D] dark:border-[#1E293B] dark:bg-[#111A2E]/80 sm:col-span-2 lg:col-span-2"
             data-category="jembatan-tim"
             data-src="./assets/images/proyek-tim-waskita.jpg"
             data-badge="PT Waskita Karya • Tim Proyek"
@@ -1095,7 +1296,7 @@
 
         <div class="mt-10 grid gap-6 md:grid-cols-3">
           <!-- Category 1 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#A87C2D]/10 text-[#A87C2D] dark:bg-[#D4AF6A]/15 dark:text-[#D4AF6A]">
               <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
@@ -1115,7 +1316,7 @@
           </div>
 
           <!-- Category 2 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#A87C2D]/10 text-[#A87C2D] dark:bg-[#D4AF6A]/15 dark:text-[#D4AF6A]">
               <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" />
@@ -1134,7 +1335,7 @@
           </div>
 
           <!-- Category 3 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-6 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#A87C2D]/10 text-[#A87C2D] dark:bg-[#D4AF6A]/15 dark:text-[#D4AF6A]">
               <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
@@ -1188,7 +1389,7 @@
 
         <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <!-- Ref 1 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">04 Des 2023 – 27 Okt 2025</span>
               <span class="rounded bg-[#F8F7F4] px-2 py-0.5 text-[11px] font-medium text-[#475569] dark:bg-[#0B1120] dark:text-[#94A3B8]">Surat Keterangan</span>
@@ -1201,7 +1402,7 @@
           </div>
 
           <!-- Ref 2 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">01 Sep 2022 – 11 Apr 2023</span>
               <span class="rounded bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">Sangat Baik</span>
@@ -1214,7 +1415,7 @@
           </div>
 
           <!-- Ref 3 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">01 Des 2021 – 05 Agu 2022</span>
               <span class="rounded bg-[#F8F7F4] px-2 py-0.5 text-[11px] font-medium text-[#475569] dark:bg-[#0B1120] dark:text-[#94A3B8]">Surat Pengalaman</span>
@@ -1227,7 +1428,7 @@
           </div>
 
           <!-- Ref 4 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">01 Mei 2017 – 20 Nov 2021</span>
               <span class="rounded bg-[#F8F7F4] px-2 py-0.5 text-[11px] font-medium text-[#475569] dark:bg-[#0B1120] dark:text-[#94A3B8]">Surat Keterangan</span>
@@ -1240,7 +1441,7 @@
           </div>
 
           <!-- Ref 5 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">15 Agu 2015 – 30 Jan 2016</span>
               <span class="rounded bg-[#F8F7F4] px-2 py-0.5 text-[11px] font-medium text-[#475569] dark:bg-[#0B1120] dark:text-[#94A3B8]">Surat Keterangan</span>
@@ -1253,7 +1454,7 @@
           </div>
 
           <!-- Ref 6 -->
-          <div class="print-card reveal rounded-2xl border border-[#E7E5E0] bg-white p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]">
+          <div class="print-card glass-card reveal rounded-2xl border border-[#E7E5E0]/90 bg-white/85 p-5 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/80">
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-xs font-semibold text-[#A87C2D] dark:text-[#D4AF6A]">21 Apr 2015 – 13 Agu 2015</span>
               <span class="rounded bg-[#F8F7F4] px-2 py-0.5 text-[11px] font-medium text-[#475569] dark:bg-[#0B1120] dark:text-[#94A3B8]">Surat Pengalaman</span>
@@ -1273,7 +1474,7 @@
          ===================================================================== -->
     <section id="kontak" class="py-16 sm:py-24">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="print-card reveal overflow-hidden rounded-3xl border border-[#E7E5E0] bg-white p-8 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E] sm:p-12">
+        <div class="print-card glass-card reveal overflow-hidden rounded-3xl border border-[#E7E5E0]/90 bg-white/85 p-8 shadow-sm dark:border-[#1E293B] dark:bg-[#111A2E]/85 sm:p-12">
           <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-6">
               <p class="font-mono text-xs font-semibold uppercase tracking-widest text-[#A87C2D] dark:text-[#D4AF6A]">Diskusi Proyek &amp; Rekrutmen</p>
@@ -1354,7 +1555,7 @@
     </section>
   </main>
 
-  <footer class="border-t border-[#E7E5E0] py-8 dark:border-[#1E293B]">
+  <footer class="relative z-10 border-t border-[#E7E5E0] py-8 dark:border-[#1E293B]">
     <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 text-xs text-[#475569] dark:text-[#94A3B8] sm:flex-row sm:px-6 lg:px-8">
       <p>&copy; 2026 Eko Budi Prastiyo. Seluruh data diambil berdasarkan dokumen resmi CV &amp; referensi kerja.</p>
       <a href="#tentang" class="no-print inline-flex items-center gap-1.5 font-semibold text-[#111827] hover:text-[#A87C2D] dark:text-[#F1F5F9] dark:hover:text-[#D4AF6A]">
