@@ -65,7 +65,7 @@ body {
     opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1),
     transform 6s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
-  filter: saturate(0.92) contrast(1.04);
+  filter: brightness(1.08) saturate(1.12) contrast(1.02);
 }
 
 .bg-slide.is-active {
@@ -77,21 +77,45 @@ body {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 75% 55% at 78% 18%, rgba(168, 124, 45, 0.12), transparent 70%),
-    linear-gradient(180deg, rgba(248, 247, 244, 0.78) 0%, rgba(248, 247, 244, 0.84) 55%, rgba(248, 247, 244, 0.88) 100%);
+    radial-gradient(ellipse 75% 55% at 78% 18%, rgba(168, 124, 45, 0.08), transparent 70%),
+    linear-gradient(180deg, rgba(248, 247, 244, 0.48) 0%, rgba(248, 247, 244, 0.44) 50%, rgba(248, 247, 244, 0.56) 100%);
   transition: background 0.3s ease;
 }
 
 html.dark .ambient-scrim {
   background:
-    radial-gradient(ellipse 70% 55% at 80% 18%, rgba(212, 175, 106, 0.11), transparent 70%),
-    linear-gradient(180deg, rgba(7, 13, 27, 0.72) 0%, rgba(11, 17, 32, 0.78) 55%, rgba(7, 13, 27, 0.84) 100%);
+    radial-gradient(ellipse 70% 55% at 80% 18%, rgba(212, 175, 106, 0.09), transparent 70%),
+    linear-gradient(180deg, rgba(7, 13, 27, 0.50) 0%, rgba(11, 17, 32, 0.46) 50%, rgba(7, 13, 27, 0.58) 100%);
 }
 
 /* Subtle Frosted Glass Surface for Cards Over Ambient Photos */
 .glass-card {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-heading {
+  background: rgba(248, 247, 244, 0.80);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 10px 30px -16px rgba(15, 23, 42, 0.16);
+}
+
+html.dark .glass-heading {
+  background: rgba(11, 17, 32, 0.74);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 32px -16px rgba(0, 0, 0, 0.55);
+}
+
+.site-footer {
+  background: rgba(248, 247, 244, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+html.dark .site-footer {
+  background: rgba(11, 17, 32, 0.76);
 }
 
 /* Scroll Scene Indicator Pill (Desktop XL+) */
@@ -229,12 +253,12 @@ html.dark .site-header.is-scrolled {
     top: 0;
     right: 0;
     bottom: 0;
-    width: 58%;
+    width: 56%;
     pointer-events: none;
   }
 
   .career-journey-photo img {
-    object-position: center 16%;
+    object-position: 24% bottom;
   }
 
   .career-journey-photo-fade {
@@ -243,16 +267,16 @@ html.dark .site-header.is-scrolled {
         90deg,
         #071426 0%,
         #071426 8%,
-        rgba(7, 20, 38, 0.92) 22%,
-        rgba(7, 20, 38, 0.52) 48%,
-        rgba(7, 20, 38, 0.12) 76%,
-        rgba(7, 20, 38, 0.30) 100%
+        rgba(7, 20, 38, 0.88) 20%,
+        rgba(7, 20, 38, 0.36) 38%,
+        rgba(7, 20, 38, 0.06) 60%,
+        rgba(7, 20, 38, 0.18) 100%
       ),
       linear-gradient(
         to top,
-        #071426 0%,
-        rgba(7, 20, 38, 0.35) 20%,
-        transparent 45%
+        rgba(7, 20, 38, 0.82) 0%,
+        rgba(7, 20, 38, 0.18) 8%,
+        transparent 18%
       );
   }
 }
